@@ -1,4 +1,4 @@
-This is a tool to compile languages like C, C++, or Rust into Luau! 
+This is a fun tool to compile languages like C, C++, or Rust into Luau! 
 
 Currently this **is not** able to port existing larger projects to Luau, for that I recommend something like [Wasynth](https://github.com/Rerumu/Wasynth).
 
